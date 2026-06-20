@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/login.css">
+</head>
+<body class="auth-page">
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav"><a href="register.html">Inscription</a></nav>
+  </header>
+  <main class="layout">
+    <section class="panel auth-card">
+      <h1>Connexion</h1>
+      <p class="muted">Accédez à votre espace selon votre rôle.</p>
+      <form class="form" data-login-form>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Mot de passe <input type="password" name="password" required></label>
+        <button class="btn primary" type="submit">Se connecter</button>
+        <button class="btn" type="button" data-reset-password>Mot de passe oublié</button>
+      </form>
+      <p class="status" data-status></p>
+    </section>
+  </main>
+  <script type="module" src="../js/pages/login.js"></script>
+</body>
+</html>

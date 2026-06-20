@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin annonces - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav"><a href="../dashboard-admin.html">Dashboard</a><a href="annonces.html">Vue publique</a></nav>
+  </header>
+  <main class="layout admin-shell">
+    <aside class="side-nav"><a href="admin-utilisateurs.html">Utilisateurs</a><a href="admin-annonces.html">Annonces</a><a href="admin-filieres.html">Filières</a></aside>
+    <section>
+      <form class="panel form full" data-announcement-form>
+        <h1>Créer une annonce</h1>
+        <label>Titre <input name="titre" required></label>
+        <label>Contenu <textarea name="contenu" required></textarea></label>
+        <label>Priorité
+          <select name="priorite">
+            <option value="info">Info</option>
+            <option value="important">Important</option>
+            <option value="urgent">Urgent</option>
+            <option value="critical">Critique</option>
+          </select>
+        </label>
+        <label>Cible <input name="cible" value="Tous"></label>
+        <label>Filière <input name="filiere"></label>
+        <label>Groupe <input name="groupe"></label>
+        <label><input type="checkbox" name="lectureObligatoire"> Lecture obligatoire</label>
+        <button class="btn primary" type="submit">Publier</button>
+      </form>
+      <p class="status" data-status></p>
+      <section class="panel">
+        <h2>Annonces actives</h2>
+        <div class="table-wrap"><table><thead><tr><th>Titre</th><th>Priorité</th><th>Date</th><th>Action</th></tr></thead><tbody data-announcement-table></tbody></table></div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="../js/pages/admin-annonces.js"></script>
+</body>
+</html>

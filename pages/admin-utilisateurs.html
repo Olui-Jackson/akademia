@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin utilisateurs - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a><nav class="nav"><a href="../dashboard-admin.html">Dashboard</a></nav></header>
+  <main class="layout admin-shell">
+    <aside class="side-nav"><a href="admin-utilisateurs.html">Utilisateurs</a><a href="admin-annonces.html">Annonces</a><a href="admin-filieres.html">Filières</a></aside>
+    <section class="panel">
+      <div class="section-title"><h1>Utilisateurs</h1><select data-role-filter></select></div>
+      <p class="status" data-status></p>
+      <div class="table-wrap"><table><thead><tr><th>Nom</th><th>Prénom</th><th>Email</th><th>Filière</th><th>Groupe</th></tr></thead><tbody data-users-table></tbody></table></div>
+    </section>
+  </main>
+  <script type="module" src="../js/pages/admin-utilisateurs.js"></script>
+</body>
+</html>

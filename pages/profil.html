@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav">
+      <a href="../dashboard-etudiant.html">Dashboard</a>
+      <a href="annonces.html">Annonces</a>
+      <a href="questions.html">Questions</a>
+    </nav>
+  </header>
+
+  <main class="layout profile-layout">
+    <section class="panel profile-card" data-profile-card>
+      <p class="status" data-status>Chargement du profil...</p>
+    </section>
+
+    <section class="panel">
+      <div class="section-title">
+        <h2>Avatar</h2>
+        <span class="muted">Choisissez votre identité visuelle</span>
+      </div>
+      <div class="avatar-grid" data-avatar-grid></div>
+      <button class="btn primary" type="button" data-save-avatar>Enregistrer l'avatar</button>
+    </section>
+
+    <section class="panel">
+      <div class="section-title">
+        <h2>Paramètres</h2>
+        <span class="muted">Apparence</span>
+      </div>
+      <label>Thème
+        <select data-theme-select>
+          <option value="light">Jour</option>
+          <option value="dark">Nuit</option>
+          <option value="system">Système</option>
+        </select>
+      </label>
+    </section>
+  </main>
+
+  <script type="module" src="../js/theme.js"></script>
+  <script type="module" src="../js/pages/profil.js"></script>
+</body>
+</html>

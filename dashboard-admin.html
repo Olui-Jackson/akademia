@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard admin</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="notification-container">
+  <button id="notificationBtn">
+    🔔
+    <span id="notificationCount">0</span>
+  </button>
+</div>
+<div id="notificationPanel" class="notification-panel">
+
+  <h3>Notifications</h3>
+
+  <div id="notificationList">
+    Chargement...
+  </div>
+
+</div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav">
+      <a href="pages/admin-utilisateurs.html">Utilisateurs</a>
+      <a href="pages/admin-annonces.html">Annonces</a>
+      <a href="pages/admin-filieres.html">Filières</a>
+      <div class="profile-menu" data-profile-menu></div>
+    </nav>
+  </header>
+  <main class="layout admin-shell">
+    <aside class="side-nav">
+      <a href="pages/admin-utilisateurs.html">Utilisateurs</a>
+      <a href="pages/admin-annonces.html">Annonces</a>
+      <a href="pages/admin-filieres.html">Filières</a>
+      <a href="pages/profil.html">Profil</a>
+    </aside>
+    <section class="panel">
+      <div class="section-title">
+        <div>
+          <h1>Espace administration</h1>
+          <p class="muted">Administrez les comptes, les annonces et les filières depuis les écrans dédiés.</p>
+        </div>
+        <span class="role-badge role-administration">Administration</span>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="js/pages/dashboard.js"></script>
+</body>
+</html>

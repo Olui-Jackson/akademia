@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription admin - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/register.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav"><a href="login.html">Connexion</a></nav>
+  </header>
+  <main class="layout register-grid">
+    <section class="panel">
+      <h1>Inscription administration</h1>
+      <form class="form full" data-register-form>
+        <label>Nom <input name="nom" required></label>
+        <label>Prénom <input name="prenom" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Mot de passe <input type="password" name="password" minlength="6" required></label>
+        <label>Rôle
+          <select name="role">
+            <option value="administration">Administration</option>
+            <option value="chef_classe">Chef de classe</option>
+          </select>
+        </label>
+        <label>Filière <input name="filiere"></label>
+        <label>Groupe <input name="groupe"></label>
+        <label>Ecole <input name="ecole" value="Akademia"></label>
+        <button class="btn primary" type="submit">Créer le compte</button>
+      </form>
+      <p class="status" data-status></p>
+    </section>
+    <aside class="panel"><h2>Accès encadré</h2><p class="muted">A sécuriser avec des règles Firestore avant production.</p></aside>
+  </main>
+  <script type="module" src="../js/pages/register.js"></script>
+</body>
+</html>

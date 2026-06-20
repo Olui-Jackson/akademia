@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard chef</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav">
+      <a href="pages/admin-annonces.html">Annonces</a>
+      <a href="pages/questions.html">Questions</a>
+      <div class="profile-menu" data-profile-menu></div>
+    </nav>
+  </header>
+  <main class="layout">
+    <section class="panel">
+      <div class="section-title">
+        <div>
+          <h1>Espace chef de classe</h1>
+          <p class="muted">Publiez les informations utiles et suivez les échanges de votre groupe.</p>
+        </div>
+        <span class="role-badge role-chef_classe">Chef de classe</span>
+      </div>
+    </section>
+    <section class="grid">
+      <a class="card" href="pages/admin-annonces.html"><strong>Gérer les annonces</strong><p class="muted">Créer et suivre les annonces.</p></a>
+      <a class="card" href="pages/questions.html"><strong>Questions</strong><p class="muted">Répondre aux étudiants.</p></a>
+      <a class="card" href="pages/profil.html"><strong>Profil</strong><p class="muted">Avatar, rôle et préférences.</p></a>
+    </section>
+  </main>
+  <script type="module" src="js/pages/dashboard.js"></script>
+</body>
+</html>

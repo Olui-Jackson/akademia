@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Détail question - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav"><a href="questions.html">Retour</a></nav>
+  </header>
+  <main class="layout">
+    <p class="status" data-status></p>
+    <section data-question-detail></section>
+    <section class="section-title"><h2>Réponses</h2></section>
+    <section class="list" data-answers></section>
+    <form class="panel form full" data-answer-form>
+      <h2>Répondre</h2>
+      <label>Réponse <textarea name="contenu" required></textarea></label>
+      <button class="btn primary" type="submit">Publier la réponse</button>
+    </form>
+  </main>
+  <script type="module" src="../js/pages/question-detail.js"></script>
+</body>
+</html>

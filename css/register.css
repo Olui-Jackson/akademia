@@ -1,0 +1,10 @@
+.register-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+  gap: 22px;
+  align-items: start;
+}
+
+@media (max-width: 860px) {
+  .register-grid { grid-template-columns: 1fr; }
+}

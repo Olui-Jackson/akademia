@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Questions - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a>
+    <nav class="nav"><a href="annonces.html">Annonces</a><a href="login.html">Connexion</a></nav>
+  </header>
+  <main class="layout">
+    <section class="grid">
+      <form class="panel form full" data-question-form>
+        <h1>Poser une question</h1>
+        <label>Question <textarea name="question" required></textarea></label>
+        <label>Filière <input name="filiere" placeholder="Développement Web"></label>
+        <label>Groupe <input name="groupe" placeholder="Back-End"></label>
+        <label>Tags <input name="tags" placeholder="general, cours"></label>
+        <button class="btn primary" type="submit">Publier</button>
+      </form>
+      <section>
+        <div class="section-title"><h2>Questions récentes</h2></div>
+        <p class="status" data-status></p>
+        <div class="list" data-questions></div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="../js/pages/questions.js"></script>
+</body>
+</html>

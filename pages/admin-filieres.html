@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin filières - AKADEMIA</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark">A</span> AKADEMIA</a><nav class="nav"><a href="../dashboard-admin.html">Dashboard</a></nav></header>
+  <main class="layout admin-shell">
+    <aside class="side-nav"><a href="admin-utilisateurs.html">Utilisateurs</a><a href="admin-annonces.html">Annonces</a><a href="admin-filieres.html">Filières</a></aside>
+    <section>
+      <form class="panel form full" data-filiere-form>
+        <h1>Créer une filière</h1>
+        <label>Nom <input name="nom" required></label>
+        <label>Description <textarea name="description"></textarea></label>
+        <label>Groupes <input name="groupes" placeholder="Back-End, Front-End, Full-Stack"></label>
+        <button class="btn primary" type="submit">Enregistrer</button>
+      </form>
+      <p class="status" data-status></p>
+      <section class="list" data-filieres></section>
+    </section>
+  </main>
+  <script type="module" src="../js/pages/admin-filieres.js"></script>
+</body>
+</html>
