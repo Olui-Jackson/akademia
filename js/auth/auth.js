@@ -26,6 +26,19 @@ import { ROLES, getRoleConfig } from "./roles.js";
 export async function registerUser(profile) {
   try {
     const credential = await createUserWithEmailAndPassword(auth, profile.email, profile.password);
+    let canaux = ["Tous"];
+
+if (profile.groupe === "Front-End") {
+  canaux = ["Tous", "Front-End"];
+}
+
+if (profile.groupe === "Back-End") {
+  canaux = ["Tous", "Back-End"];
+}
+
+if (profile.groupe === "Full-Stack") {
+  canaux = ["Tous", "Front-End", "Back-End"];
+}
     const userData = {
       uid: credential.user.uid,
       nom: profile.nom,
@@ -34,6 +47,7 @@ export async function registerUser(profile) {
       role: profile.role || ROLES.STUDENT,
       filiere: profile.filiere || "",
       groupe: profile.groupe || "",
+      canaux,
       ecole: profile.ecole || "Akademia",
       avatar: profile.avatar || "avatar_01",
       theme: profile.theme || "system",

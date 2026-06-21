@@ -232,8 +232,8 @@ export async function addFavorite(userId, type, referenceId, data = {}) {
       createdAt: serverTimestamp()
     });
     if (type === "annonce") {
-      await updateDoc(doc(db, COLLECTIONS.ANNONCES, referenceId), { favoris: increment(1) });
-    }
+     await updateDoc(doc(db, COLLECTIONS.ANNONCES, referenceId), { favoris: increment(1) });
+   }
     return { id };
   });
 }
